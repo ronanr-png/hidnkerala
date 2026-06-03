@@ -6,20 +6,21 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#1e3c2f;color:#e3dccc;font-family:'Helvetica Neue',Arial,sans-serif}
 nav{padding:20px 44px;display:flex;align-items:center;justify-content:space-between;border-bottom:0.5px solid rgba(227,220,204,0.12)}
-.hero-text{padding:56px 44px 40px;border-bottom:none}
-.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(227,220,204,0.45);margin-bottom:16px}
+.hero-text{padding:56px 44px 44px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.hero-left .eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(227,220,204,0.45);margin-bottom:16px}
 h1{font-size:62px;line-height:1.0;color:#e3dccc;letter-spacing:-2px;font-weight:400;margin-bottom:20px}
 h1 strong{font-weight:700}
-.sub{font-size:17px;color:rgba(227,220,204,0.55);line-height:1.65;max-width:580px;margin-bottom:32px}
-.counter-bar{display:flex;align-items:center;gap:20px;margin-bottom:32px}
+.sub{font-size:16px;color:rgba(227,220,204,0.55);line-height:1.65}
+.hero-right{display:flex;flex-direction:column;gap:28px}
+.counter-bar{display:flex;align-items:center;gap:16px}
 .counter-pill{background:rgba(227,220,204,0.07);border:0.5px solid rgba(227,220,204,0.2);border-radius:40px;padding:10px 20px;display:flex;flex-direction:column;gap:2px}
 .counter-num{font-size:24px;font-weight:700;color:#8fb89a}
-.progress{width:180px;height:4px;background:rgba(227,220,204,0.12);border-radius:2px;overflow:hidden}
+.progress{width:140px;height:4px;background:rgba(227,220,204,0.12);border-radius:2px;overflow:hidden}
 .progress-fill{width:50%;height:100%;background:#8fb89a;border-radius:2px}
-.btn-row{display:flex;gap:14px;flex-wrap:wrap}
-.cta-btn{background:#e3dccc;color:#1e3c2f;font-size:14px;font-weight:600;padding:14px 32px;border-radius:4px;cursor:pointer;border:none;font-family:inherit;text-decoration:none;display:inline-block}
-.pdf-btn{display:inline-flex;align-items:center;gap:8px;color:#e3dccc;font-size:13px;padding:13px 22px;border-radius:4px;border:0.5px solid rgba(227,220,204,0.3);text-decoration:none}
-.hero-img{width:100%;height:480px;object-fit:cover;object-position:center;display:block;border-bottom:0.5px solid rgba(227,220,204,0.12)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.cta-btn{background:#e3dccc;color:#1e3c2f;font-size:14px;font-weight:600;padding:14px 28px;border-radius:4px;cursor:pointer;border:none;font-family:inherit;text-decoration:none;display:inline-block}
+.pdf-btn{display:inline-flex;align-items:center;gap:8px;color:#e3dccc;font-size:13px;padding:13px 20px;border-radius:4px;border:0.5px solid rgba(227,220,204,0.3);text-decoration:none}
+.hero-img{width:100%;height:480px;object-fit:cover;object-position:center;display:block;border-top:0.5px solid rgba(227,220,204,0.12);border-bottom:0.5px solid rgba(227,220,204,0.12)}
 .strip{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;border-bottom:0.5px solid rgba(227,220,204,0.12)}
 .cell{padding:26px 32px;border-right:0.5px solid rgba(227,220,204,0.1)}
 .cell:last-child{border-right:none}
@@ -63,22 +64,26 @@ footer span{font-size:11px;color:rgba(227,220,204,0.25);letter-spacing:1px}
 </nav>
 
 <div class="hero-text">
-  <div class="eyebrow">Première édition · Voyage de groupe</div>
-  <h1><strong>Kerala,</strong><br>l'Inde du Sud</h1>
-  <div class="sub">Nature luxuriante et douceur de vivre — backwaters, traditions ancestrales,<br>plantations de thé, plage et cuisine locale.<br>Un petit groupe pour une expérience hors du commun.</div>
-  <div class="counter-bar">
-    <div class="counter-pill">
-      <span style="font-size:10px;text-transform:uppercase;letter-spacing:1.5px;opacity:0.4">Inscrits</span>
-      <span class="counter-num">3 / 6</span>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:6px">
-      <div class="progress"><div class="progress-fill"></div></div>
-      <span style="font-size:11px;color:rgba(227,220,204,0.35)">encore 3 personnes pour confirmer le départ</span>
-    </div>
+  <div class="hero-left">
+    <div class="eyebrow">Première édition · Voyage de groupe</div>
+    <h1><strong>Kerala,</strong><br>l'Inde du Sud</h1>
+    <div class="sub">Nature luxuriante et douceur de vivre — backwaters,<br>traditions ancestrales, plantations de thé, plage<br>et cuisine locale. Un petit groupe pour une<br>expérience hors du commun.</div>
   </div>
-  <div class="btn-row">
-    <a class="cta-btn" href="#form">Rejoindre le groupe →</a>
-    <a class="pdf-btn" href="ITINERAIRE_-_GROUPE_KERALA_NOVEMBRE_26_-.pdf" download>↓ Télécharger l'itinéraire</a>
+  <div class="hero-right">
+    <div class="counter-bar">
+      <div class="counter-pill">
+        <span style="font-size:10px;text-transform:uppercase;letter-spacing:1.5px;opacity:0.4">Inscrits</span>
+        <span class="counter-num">3 / 6</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <div class="progress"><div class="progress-fill"></div></div>
+        <span style="font-size:11px;color:rgba(227,220,204,0.35)">encore 3 personnes pour confirmer le départ</span>
+      </div>
+    </div>
+    <div class="btn-row">
+      <a class="cta-btn" href="#form">Rejoindre le groupe →</a>
+      <a class="pdf-btn" href="ITINERAIRE_-_GROUPE_KERALA_NOVEMBRE_26_-.pdf" download>↓ Itinéraire PDF</a>
+    </div>
   </div>
 </div>
 
